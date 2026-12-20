@@ -1,11 +1,11 @@
 {
-  "ETH:queda24h": 1797753225451,
-  "BTC:queda24h": 1797753225451,
+  "ETH:queda24h": 1797775356464,
+  "BTC:queda24h": 1797775356464,
   "BTC:alta24h": 1797701253637,
   "ETH:alta24h": 1797701253637,
   "ETH:queda24hMedia": 1797445229859,
   "ETH:alta24hMedia": 1797684942482,
-  "sinal:ETH:2": 1797684942482,
+  "sinal:ETH:2": 1797775356464,
   "ETH:rsiBaixo": 1797445229859,
   "ETH:distMaxima": 1797602306194,
   "BTC:alta24hMedia": 1797684942482,
@@ -16,7 +16,7 @@
     "avisos": 6,
     "ultimo": 1794683789365
   },
-  "BTC:distMaxima": 1797753225451,
+  "BTC:distMaxima": 1797775356464,
   "sinal:ETH:3": 1797406220749,
   "sinal:BTC:3": 1797619385331,
   "BTC:queda24hGrande": 1796478201370,
