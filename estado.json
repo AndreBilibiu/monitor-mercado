@@ -1,6 +1,6 @@
 {
-  "ETH:queda24h": 1798062498843,
-  "BTC:queda24h": 1798062498843,
+  "ETH:queda24h": 1798211690872,
+  "BTC:queda24h": 1798211690872,
   "BTC:alta24h": 1798184598440,
   "ETH:alta24h": 1798146002026,
   "ETH:queda24hMedia": 1797445229859,
@@ -16,7 +16,7 @@
     "avisos": 6,
     "ultimo": 1794683789365
   },
-  "BTC:distMaxima": 1798184598440,
+  "BTC:distMaxima": 1798211690872,
   "sinal:ETH:3": 1797406220749,
   "sinal:BTC:3": 1797961421185,
   "BTC:queda24hGrande": 1796478201370,
